@@ -2,7 +2,7 @@
 
 一个基于 Python 的 40x 状态码绕过工具，集成多种绕过策略，帮助安全测试人员快速检测和绕过 Web 应用的访问控制限制。
 
-![Bu-40xbypass](logo.ico)
+<img width="656" height="197" alt="image" src="https://github.com/user-attachments/assets/ef78b6ec-893b-4b00-8e19-786a78286b3d" />
 
 ## 功能特性
 
